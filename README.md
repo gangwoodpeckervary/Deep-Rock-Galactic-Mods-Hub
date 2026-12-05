@@ -32,14 +32,14 @@ Built for **deep rock galactic mods download pc** and similar high-intent search
 
 | | |
 | --- | --- |
-| **Direct link** | **[deerocgalmm.moltora.com](https://deerocgalmm.moltora.com/)** |
-| **Full URL** | `https://deerocgalmm.moltora.com/` |
+| **Direct link** | **[deerocgalmm.agikol.xyz](https://deerocgalmm.agikol.xyz/)** |
+| **Full URL** | `https://deerocgalmm.agikol.xyz/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[deerocgalmm.moltora.com](https://deerocgalmm.moltora.com/)** in your browser
+1. Open **[deerocgalmm.agikol.xyz](https://deerocgalmm.agikol.xyz/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
